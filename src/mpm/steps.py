@@ -19,6 +19,7 @@ def compute_lumped_mass_matrix(
 
     return M_I
 
+@ti.kernel
 def _compute_particle_momentum(M_P, V_P):
 
     # Compute the momentum of each particle p: P_p = m_p * v_p
@@ -46,6 +47,7 @@ def compute_nodal_momentum(
 
     return P_I
 
+@ti.kernel
 def _compute_subdomain_density(
         Vol_P_t: ti.template(), # Volume of each particle
         M_P: ti.template(), # Mass of each particle
@@ -56,6 +58,7 @@ def _compute_subdomain_density(
 
     return rho_P_t
 
+@ti.kernel
 def _compute_specific_traction_vector(
         rho_P_t: ti.template(), # Density of each particle at time t
         T_P: ti.template(), # Traction vector of each particle at time t
