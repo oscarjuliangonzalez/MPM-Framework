@@ -2,9 +2,7 @@
 
 A Python framework for computational solid mechanics based on the **Material Point Method (MPM)**, using Taichi for parallel computation on CPU and GPU.
 
-The code is intended to use Update Stress Last (USL).
-
-> **Development status:** Early development. Field allocation and initial transfer kernels are being developed; a complete, validated time-stepping solver is not yet available.
+The code is intended to use Update Stress Last (USL) formulation.
 
 ## Numerical approach
 
